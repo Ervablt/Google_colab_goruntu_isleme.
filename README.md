@@ -1,1 +1,6 @@
-# Google_colab_goruntu_isleme.
+Temel görüntü işleme tekniklerini, kütüphanelerini ve Python uygulamalarını Google Colab üzerinde gerçekleştirip tek bir teknik raporda topladım.
+
+> *1. İlk olarak OpenCV'nin görüntüleri arka planda NumPy piksel matrisleri olarak işlediğini inceledim. Tek bir görsel üzerinde **Gri Tonlama, Gaussian Bulanıklaştırma, Canny Kenar Algılama ve Eşikleme (Thresholding)** olmak üzere 4 temel işlemi uyguladım.*
+> *2. Video kareleri boyunca hareket eden bir nesnenin koordinatlarını izleyen **Nesne Takibi (Object Tracking)** mantığını 3 ardışık kare simülasyonuyla gösterdim. Ardından görsellerden metin okuyan **OCR teknolojisini** (Tesseract ve EasyOCR) araştırdım ve eşikleme sonrası karakterlerin sınır kutularıyla nasıl ayrıştırıldığını uyguladım.*
+> *3. Hazır **Haar Cascade** sınıflandırıcısı kullanarak **Yüz Algılama** uygulaması yaptım ve portre görüntüsünde yüzün koordinatlarını tespit edip çerçeve içine aldım.*
+> *4. Görüntü karşılaştırma (`absdiff`, SSIM) ve kameradan gerçek zamanlı kare okuma mantığını araştırdım. **OpenCV**'nin gerçek zamanlı hız, **Pillow**'un hafif format düzenleme, **MediaPipe**'ın ise hazır insan/iskelet takibi için öne çıktığını karşılaştırdım. Son olarak Nexova bünyesinde geliştirilebilecek **Akıllı Raf Stok Takibi, OCR Fatura Dijitalleştirme ve İş Güvenliği İzleme** olmak üzere 3 proje fikri önerdim."*
