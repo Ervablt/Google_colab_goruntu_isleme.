@@ -1,0 +1,1 @@
+# Google_colab_goruntu_isleme.
